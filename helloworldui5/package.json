@@ -5,8 +5,7 @@
   "private": true,
   "scripts": {
     "start": "ui5 serve -o index.html",
-    "build": "ui5 build -a --clean-dest",
-    "lint": "eslint webapp"
+    "build": "ui5 build -a --clean-dest"
   },
   "devDependencies": {
     "@ui5/cli": "^4.0.0"

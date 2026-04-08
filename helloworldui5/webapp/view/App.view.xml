@@ -15,7 +15,7 @@
                             justifyContent="Center">
                             <Title
                                 id="helloTitle"
-                                text="{i18n>helloMsg}"
+                                text="{i18n>helloTitleText}"
                                 class="sapUiMediumMarginBottom" />
                             <Input
                                 id="nameInput"
@@ -28,10 +28,6 @@
                                 text="{i18n>showHelloButtonText}"
                                 press=".onShowHello"
                                 class="sapUiSmallMarginBottom" />
-                            <Text
-                                id="helloText"
-                                text=""
-                                class="sapUiSmallMarginTop" />
                         </VBox>
                     </content>
                 </Page>
